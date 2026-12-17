@@ -15,7 +15,7 @@ Sou estudante em desenvolvimento web pelo **Programa Trilhas**, apaixonado(a) po
 ### 📂 Meus principais projetos
 - 📌 **[Projeto Desafio 1]** — [Desenvolvimento de um formulário de cadastro utilizando HTML, CSS e JavaScript, com foco na criação de uma página baseada em um layout disponibilizado no Figma. O projeto envolveu a construção da estrutura visual do formulário, estilização dos campos e implementação de validações para telefone, e-mail, CPF e data de nascimento, além da utilização do Git e GitHub para versionamento e colaboração em equipe.]
 - 📌 **[Projeto Desafio 2]** — [No **Desafio 2 — Formulário com Validação**, desenvolvido em dupla, criei uma página web com um formulário de cadastro. Utilizei **HTML** para montar a estrutura, **CSS** para estilizar seguindo o design do Figma e **JavaScript** para validar os campos de telefone, e-mail, CPF e data de nascimento. Sempre que o usuário digita algo incorreto, uma mensagem de erro aparece logo abaixo do campo. Todo o projeto foi salvo e compartilhado no **GitHub**, com commits organizados por etapas de desenvolvimento.]
-- 📌 **[Portfólio Pessoal]** — [breve descrição]
+- 📌 **[Portfólio Pessoal]** — [Neste desafio, atualizei meu portfólio e organizei meus projetos desenvolvidos ao longo do Programa Trilhas, transformando o GitHub em uma verdadeira ferramenta de apresentação profissional. Criei e atualizei os READMEs do meu perfil e dos repositórios dos projetos, além de publicar o portfólio na internet, para que recrutadores e outras pessoas possam conhecer minhas habilidades e trabalhos!]
 
 ### 🔗 Onde me encontrar
 - 🌐 **Portfólio:** [https://github.com/anacdslima]
