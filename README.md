@@ -13,6 +13,14 @@ Sou estudante em desenvolvimento web pelo **Programa Trilhas**, apaixonada por t
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </div>
 
+<div>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</div>
+
 ### 📂 Meus principais projetos
 
 - 📌 **[Meu primeiro portfolio]** — Desenvolvimento de um formulário de cadastro utilizando HTML, CSS e JavaScript, com foco na criação de uma página baseada em um layout disponibilizado no Figma. O projeto envolveu a construção da estrutura visual do formulário, estilização dos campos e implementação de validações para telefone, e-mail, CPF e data de nascimento, além da utilização do Git e GitHub para versionamento e colaboração em equipe.
