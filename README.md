@@ -31,7 +31,7 @@ Sou estudante em desenvolvimento web pelo **Programa Trilhas**, apaixonada por t
 
 ### 🔗 Onde me encontrar
 
-- 🌐 **Portfólio:** [https://github.com/anacdslima/meu-portfolio/settings/pages]
+- 🌐 **Portfólio:** [https://anacdslima.github.io/meu-portfolio/]
 
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/ana-caroline-da-silva-lima-38a119213/]
 
